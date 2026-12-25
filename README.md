@@ -4,8 +4,8 @@
 
 **Building production RAG, multi-agent, and recommendation systems — based in Alexandria, Egypt**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](#)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nada-bastawi-4a4621278)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nada.bastawi@ejust.edu.eg)
 
 </div>
 
@@ -36,7 +36,6 @@
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
 
@@ -76,14 +75,12 @@
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 **Cloud, DevOps & testing**
 
 ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -101,19 +98,10 @@
 - **[HybridRecMCP](https://github.com/NadaBastawi/hybridrecmcp)** — hybrid recommender (SVD + content-based) served via FastAPI, Streamlit, and an MCP server. 96.2% Precision@5, full CI/test suite. [Live demo](https://hybridrecmcp-w4yxzprsd9m6bdlrxd6puy.streamlit.app/)
 - **[FastAPI GitHub Issue Triage](https://github.com/NadaBastawi/multi-agent-github-issue-triage)** — 4-agent CrewAI pipeline that triages GitHub issues and drafts maintainer replies
 
-### GitHub stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=NadaBastawi&show_icons=true&theme=default&hide_border=true&count_private=true"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NadaBastawi&layout=compact&theme=default&hide_border=true"/>
-
-</div>
-
 ### Certifications
 
-![OCI GenAI](https://img.shields.io/badge/Oracle-Generative_AI_Professional-F80000?style=flat-square&logo=oracle&logoColor=white)
-![Azure AI](https://img.shields.io/badge/Microsoft-Azure_AI_Apps_%26_Agents_Associate-0078D4?style=flat-square&logo=microsoft&logoColor=white)
+[![OCI GenAI](https://img.shields.io/badge/Oracle-Generative_AI_Professional-F80000?style=flat-square&logo=oracle&logoColor=white)](https://catalog-education.oracle.com/ords/certview/sharebadge?id=104C017EE475A7657F12C5A49EFE48F4F877FE586A3C91DD88437354630CA55A)
+[![Azure AI](https://img.shields.io/badge/Microsoft-Azure_AI_Apps_%26_Agents_Associate-0078D4?style=flat-square&logo=microsoft&logoColor=white)](https://learn.microsoft.com/en-gb/users/nadakhaled-5498/credentials/5108b459d4787014)
 
 ---
 
